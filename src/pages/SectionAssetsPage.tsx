@@ -249,7 +249,7 @@ export function SectionAssetsPage({ onNavigateLibrary }: SectionAssetsPageProps)
               onCopy={() => handleCopy('home-hero')}
               onDownload={() =>
                 downloadFileUrl(
-                  '/assets/cutouts/aus-hero-founder.png',
+                  '/assets/cutouts/aus-hero-founder.png?v=3',
                   'aus-hero-founder-transparent.png'
                 )
               }
@@ -294,7 +294,7 @@ export function SectionAssetsPage({ onNavigateLibrary }: SectionAssetsPageProps)
                       type="button"
                       onClick={() =>
                         downloadFileUrl(
-                          '/assets/cutouts/aus-hero-founder.png',
+                          '/assets/cutouts/aus-hero-founder.png?v=3',
                           'aus-hero-founder-transparent.png'
                         )
                       }
@@ -337,7 +337,7 @@ export function SectionAssetsPage({ onNavigateLibrary }: SectionAssetsPageProps)
               onCopy={() => handleCopy('pricing-hero')}
               onDownload={() =>
                 downloadFileUrl(
-                  '/assets/cutouts/aus-pricing-advisor.png',
+                  '/assets/cutouts/aus-pricing-advisor.png?v=3',
                   'aus-pricing-advisor-transparent.png'
                 )
               }
@@ -561,7 +561,7 @@ export function SectionAssetsPage({ onNavigateLibrary }: SectionAssetsPageProps)
               onCopy={() => handleCopy('integration')}
               onDownload={() =>
                 downloadFileUrl(
-                  '/assets/cutouts/aus-woman-glasses-phone.png',
+                  '/assets/cutouts/aus-woman-glasses-phone.png?v=3',
                   'aus-woman-glasses-phone-transparent.png'
                 )
               }
@@ -608,7 +608,7 @@ export function SectionAssetsPage({ onNavigateLibrary }: SectionAssetsPageProps)
                       type="button"
                       onClick={() =>
                         downloadFileUrl(
-                          '/assets/cutouts/aus-woman-glasses-phone.png',
+                          '/assets/cutouts/aus-woman-glasses-phone.png?v=3',
                           'aus-woman-glasses-phone-transparent.png'
                         )
                       }
@@ -635,7 +635,7 @@ export function SectionAssetsPage({ onNavigateLibrary }: SectionAssetsPageProps)
               copied={copiedKey === 'journey'}
               onCopy={() => handleCopy('journey')}
               onDownload={() =>
-                downloadFileUrl('/assets/cutouts/aus-man-phone.png', 'aus-man-phone-transparent.png')
+                downloadFileUrl('/assets/cutouts/aus-man-phone.png?v=3', 'aus-man-phone-transparent.png')
               }
               downloadLabel="Cutout PNG"
             />
@@ -761,7 +761,7 @@ export function SectionAssetsPage({ onNavigateLibrary }: SectionAssetsPageProps)
               onCopy={() => handleCopy('launch')}
               onDownload={() =>
                 downloadFileUrl(
-                  '/assets/cutouts/aus-woman-laptop.png',
+                  '/assets/cutouts/aus-woman-laptop.png?v=4',
                   'aus-woman-laptop-transparent.png'
                 )
               }

@@ -171,8 +171,8 @@ export function ManOnPhoneComposition({
       {/* Real Transparent Australian Cutout */}
       {showPerson && (
         <img
-          src="/assets/cutouts/aus-man-phone.png"
-          alt="Smiling Australian man in sage overshirt using his smartphone"
+          src="/assets/cutouts/aus-man-phone.png?v=3"
+          alt="Stylized matte 3D Australian man in sage overshirt using his smartphone"
           referrerPolicy="no-referrer"
           className="pointer-events-none relative z-20 mx-auto h-full w-auto max-w-[82%] object-contain object-bottom drop-shadow-[0_12px_24px_rgba(13,21,36,0.12)]"
         />
@@ -222,8 +222,8 @@ export function WomanPayrollComposition({
       {/* Real Transparent Australian Cutout */}
       {showPerson && (
         <img
-          src="/assets/cutouts/aus-woman-glasses-phone.png"
-          alt="Smiling Australian woman with glasses looking at her phone"
+          src="/assets/cutouts/aus-woman-glasses-phone.png?v=3"
+          alt="Stylized matte 3D Australian woman with glasses looking at her phone"
           referrerPolicy="no-referrer"
           className="pointer-events-none relative z-10 mx-auto h-full w-auto max-w-[78%] object-contain object-bottom drop-shadow-[0_12px_24px_rgba(13,21,36,0.1)]"
         />
@@ -442,8 +442,8 @@ export function WomanTabletComposition({
 
       {showPerson && (
         <img
-          src="/assets/cutouts/aus-woman-tablet.png"
-          alt="Smiling Australian woman manager holding a tablet"
+          src="/assets/cutouts/aus-woman-tablet.png?v=3"
+          alt="Stylized matte 3D Australian woman manager holding a tablet"
           referrerPolicy="no-referrer"
           className="pointer-events-none relative z-10 mx-auto h-full w-auto max-w-[82%] object-contain object-bottom drop-shadow-[0_12px_24px_rgba(13,21,36,0.12)]"
         />
@@ -451,12 +451,12 @@ export function WomanTabletComposition({
 
       {showUi && (
         <div
-          className={`absolute bottom-[8%] left-[4%] z-20 rounded-xl border border-[#e4e8ef] bg-white px-3.5 py-2.5 shadow-[0_14px_28px_rgba(13,21,36,0.12)] ${
-            compact ? 'scale-[0.84] origin-bottom-left' : ''
+          className={`absolute bottom-[6%] left-[4%] z-20 max-w-[92%] rounded-xl border border-[#e4e8ef] bg-white px-3.5 py-2.5 shadow-[0_14px_28px_rgba(13,21,36,0.12)] ${
+            compact ? 'scale-[0.86] origin-bottom-left' : ''
           }`}
         >
-          <div className="text-[11px] font-bold text-[#0d1524]">Site Walkthrough Booked</div>
-          <div className="mt-0.5 text-[10px] text-[#4b5565]">Surry Hills · Thu 10:30 am AEST</div>
+          <div className="text-[11px] font-bold text-[#0d1524] whitespace-nowrap">Site Walkthrough Booked</div>
+          <div className="mt-0.5 text-[10px] text-[#4b5565] whitespace-nowrap">Surry Hills · Thu 10:30 am AEST</div>
         </div>
       )}
     </div>
@@ -495,8 +495,8 @@ export function FounderCallComposition({
 
       {showPerson && (
         <img
-          src="/assets/cutouts/aus-man-call.png"
-          alt="Australian tech founder smiling on a phone call"
+          src="/assets/cutouts/aus-man-call.png?v=3"
+          alt="Stylized matte 3D Australian tech founder smiling on a phone call"
           referrerPolicy="no-referrer"
           className="pointer-events-none relative z-10 mx-auto h-full w-auto max-w-[80%] object-contain object-bottom drop-shadow-[0_12px_24px_rgba(13,21,36,0.12)]"
         />
@@ -547,15 +547,15 @@ export function SpecialistLaunchComposition({
 
       {showUi && (
         <div
-          className={`absolute left-[2%] top-[18%] z-10 w-[64%] overflow-hidden rounded-xl border border-[#e4e8ef] bg-white shadow-[0_16px_32px_rgba(13,21,36,0.1)] ${
-            compact ? 'scale-[0.88] origin-top-left' : ''
+          className={`absolute left-[0%] top-[16%] z-10 w-[58%] overflow-hidden rounded-xl border border-[#e4e8ef] bg-white shadow-[0_16px_32px_rgba(13,21,36,0.1)] ${
+            compact ? 'scale-[0.86] origin-top-left' : ''
           }`}
         >
           <div className="flex h-7 items-center gap-1.5 border-b border-[#e4e8ef] bg-[#eef2f6] px-2.5">
             <span className="h-2 w-2 rounded-full bg-[#cbd5e1]" />
             <span className="h-2 w-2 rounded-full bg-[#cbd5e1]" />
             <span className="h-2 w-2 rounded-full bg-[#cbd5e1]" />
-            <span className="mx-auto rounded bg-white px-2.5 py-0.5 text-[9px] text-[#4b5565]">
+            <span className="mx-auto rounded bg-white px-2.5 py-0.5 text-[9px] text-[#4b5565] whitespace-nowrap">
               yourbusiness.com.au
             </span>
           </div>
@@ -577,10 +577,10 @@ export function SpecialistLaunchComposition({
 
       {showPerson && (
         <img
-          src="/assets/cutouts/aus-woman-laptop.png"
-          alt="Smiling Indigenous Australian specialist holding a laptop"
+          src="/assets/cutouts/aus-woman-laptop.png?v=4"
+          alt="Stylized matte 3D Indigenous Australian specialist holding a full open silver laptop"
           referrerPolicy="no-referrer"
-          className="pointer-events-none absolute bottom-0 right-[2%] z-20 h-[96%] w-auto object-contain object-bottom drop-shadow-[0_12px_24px_rgba(13,21,36,0.12)]"
+          className="pointer-events-none absolute bottom-0 right-0 z-20 h-[94%] w-auto max-w-[68%] object-contain object-bottom drop-shadow-[0_12px_24px_rgba(13,21,36,0.12)]"
         />
       )}
     </div>
@@ -634,8 +634,8 @@ export function HeroFounderComposition({
 
       {showPerson && (
         <img
-          src="/assets/cutouts/aus-hero-founder.png"
-          alt="Australian founder in a charcoal blazer holding a laptop"
+          src="/assets/cutouts/aus-hero-founder.png?v=3"
+          alt="Stylized matte 3D Australian founder in a charcoal blazer holding a laptop"
           referrerPolicy="no-referrer"
           className="pointer-events-none relative z-10 mx-auto h-full w-auto max-w-[82%] object-contain object-bottom drop-shadow-[0_14px_28px_rgba(13,21,36,0.14)]"
         />
@@ -725,8 +725,8 @@ export function PricingAdvisorComposition({
 
       {showPerson && (
         <img
-          src="/assets/cutouts/aus-pricing-advisor.png"
-          alt="Smiling Australian client advisor in a slate-indigo blazer holding a tablet"
+          src="/assets/cutouts/aus-pricing-advisor.png?v=3"
+          alt="Stylized matte 3D Australian client advisor in a slate-indigo blazer holding a tablet"
           referrerPolicy="no-referrer"
           className="pointer-events-none relative z-10 mx-auto h-full w-auto max-w-[80%] object-contain object-bottom drop-shadow-[0_14px_28px_rgba(13,21,36,0.14)]"
         />

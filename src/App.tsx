@@ -1,17 +1,15 @@
 import { useEffect, useState } from 'react';
 import { AssetLibraryPage } from './pages/AssetLibraryPage';
 import { SectionAssetsPage } from './pages/SectionAssetsPage';
-import { MobileSectionsPage } from './pages/MobileSectionsPage';
 import { AssetInspectorModal } from './components/AssetInspectorModal';
 import { ExportKitDrawer } from './components/ExportKitDrawer';
 import type { PreviewBackdrop, SvgAssetItem } from './data/assets';
 
-type ActivePage = 'library' | 'sections' | 'mobile';
+type ActivePage = 'library' | 'sections';
 
 function parseHash(): ActivePage {
   if (typeof window === 'undefined') return 'library';
   if (window.location.hash === '#sections') return 'sections';
-  if (window.location.hash === '#mobile') return 'mobile';
   return 'library';
 }
 
@@ -44,7 +42,6 @@ export default function App() {
   const navItems: { id: ActivePage; label: string }[] = [
     { id: 'library', label: 'SVG Library' },
     { id: 'sections', label: 'Section Assets' },
-    { id: 'mobile', label: 'Mobile Sections' },
   ];
 
   return (
@@ -96,10 +93,10 @@ export default function App() {
           </button>
         </div>
 
-        {/* Compact single-line mobile nav row inside header (under 15% viewport height) */}
+        {/* Compact single-line mobile nav row inside header */}
         <nav
           aria-label="Mobile navigation"
-          className="grid grid-cols-3 border-t border-[#eef2f6] md:hidden"
+          className="grid grid-cols-2 border-t border-[#eef2f6] md:hidden"
         >
           {navItems.map((item) => (
             <button
@@ -111,11 +108,7 @@ export default function App() {
                 page === item.id ? 'text-[#6d28d9]' : 'text-[#4b5565]'
               }`}
             >
-              {item.id === 'library'
-                ? 'SVGs'
-                : item.id === 'sections'
-                ? 'Sections'
-                : 'Mobile'}
+              {item.id === 'library' ? 'SVG Library' : 'Section Assets'}
               <span
                 aria-hidden="true"
                 className={`absolute inset-x-0 bottom-0 h-[2px] bg-[#6d28d9] transition-transform duration-150 ${
@@ -138,12 +131,6 @@ export default function App() {
         {page === 'sections' && (
           <SectionAssetsPage onNavigateLibrary={() => navigate('library')} />
         )}
-        {page === 'mobile' && (
-          <MobileSectionsPage
-            onNavigateDesktop={() => navigate('sections')}
-            onNavigateLibrary={() => navigate('library')}
-          />
-        )}
       </main>
 
       {/* Quiet Footer */}
@@ -154,7 +141,7 @@ export default function App() {
             <span className="mx-2" aria-hidden="true">
               ·
             </span>
-            <span>Transparent Australian website SVGs &amp; section layouts</span>
+            <span>Stylized matte 3D Australian assets &amp; website sections</span>
           </div>
           <div className="flex flex-wrap items-center gap-6">
             {navItems.map((item) => (
