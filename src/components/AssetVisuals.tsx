@@ -918,6 +918,41 @@ export function RenderAssetVisual({
           dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.steppedCornerBracket }}
         />
       );
+    case 'dark-glow-hairline':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center px-2 [&_svg]:w-full [&_svg]:h-auto"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.darkGlowHairline }}
+        />
+      );
+    case 'dark-dashed-circuit':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center px-2 [&_svg]:w-full [&_svg]:h-auto"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.darkDashedCircuit }}
+        />
+      );
+    case 'dark-contour-crease':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center px-2 [&_svg]:w-full [&_svg]:h-auto"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.darkContourCrease }}
+        />
+      );
+    case 'dark-bracket-notch':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center px-2 [&_svg]:w-full [&_svg]:h-auto"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.darkBracketNotch }}
+        />
+      );
+    case 'dark-gradient-slashes':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center px-2 [&_svg]:w-full [&_svg]:h-auto"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.darkGradientSlashes }}
+        />
+      );
     default:
       return null;
   }

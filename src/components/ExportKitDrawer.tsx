@@ -26,6 +26,11 @@ const PURE_SVG_DOWNLOADS = [
   { id: 'curve-ribbon-divider', label: 'Swooping Ribbon & Node Divider', code: PURE_SVG_STRINGS.curveRibbonDivider },
   { id: 'hairline-dot-separator', label: 'Editorial Rule & Accent Node Bar', code: PURE_SVG_STRINGS.hairlineDotSeparator },
   { id: 'stepped-corner-bracket', label: 'Architectural Corner Frame & Ticks', code: PURE_SVG_STRINGS.steppedCornerBracket },
+  { id: 'dark-glow-hairline', label: 'Dark Mode Luminous Horizon Line', code: PURE_SVG_STRINGS.darkGlowHairline },
+  { id: 'dark-dashed-circuit', label: 'Dark Mode Dashed Circuit Rule', code: PURE_SVG_STRINGS.darkDashedCircuit },
+  { id: 'dark-contour-crease', label: 'Dark Mode Soft Contour Wave Seam', code: PURE_SVG_STRINGS.darkContourCrease },
+  { id: 'dark-bracket-notch', label: 'Dark Mode Center Notch Divider', code: PURE_SVG_STRINGS.darkBracketNotch },
+  { id: 'dark-gradient-slashes', label: 'Dark Mode Angled Tick Band', code: PURE_SVG_STRINGS.darkGradientSlashes },
 ];
 
 export function ExportKitDrawer({ open, onClose }: ExportKitDrawerProps) {

@@ -539,6 +539,131 @@ export const PURE_SVG_STRINGS = {
     <circle cx="224" cy="246" r="2" fill="#8b5cf6" fill-opacity="0.3"/>
   </g>
 </svg>`,
+
+  darkGlowHairline: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" fill="none">
+  <defs>
+    <linearGradient id="dm1_line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#465063" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#6366f1" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#6366f1" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#465063" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dm1_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="600" cy="45" rx="340" ry="30" fill="url(#dm1_glow)"/>
+  <line x1="20" y1="45" x2="1180" y2="45" stroke="url(#dm1_line)" stroke-width="1.6"/>
+  <rect x="595" y="40" width="10" height="10" rx="2" transform="rotate(45 600 45)" fill="#c4b5fd"/>
+  <circle cx="520" cy="45" r="2.5" fill="#818cf8" fill-opacity="0.8"/>
+  <circle cx="680" cy="45" r="2.5" fill="#818cf8" fill-opacity="0.8"/>
+  <line x1="460" y1="41" x2="460" y2="49" stroke="#64748b" stroke-opacity="0.6" stroke-width="1.2"/>
+  <line x1="740" y1="41" x2="740" y2="49" stroke="#64748b" stroke-opacity="0.6" stroke-width="1.2"/>
+</svg>`,
+
+  darkDashedCircuit: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" fill="none">
+  <defs>
+    <linearGradient id="dm2_base" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#465063" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#64748b" stop-opacity="0.55"/>
+      <stop offset="85%" stop-color="#64748b" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#465063" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dm2_pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#c4b5fd" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 50 H410 L438 28 H762 L790 50 H1176" stroke="url(#dm2_base)" stroke-width="1.5"/>
+  <path d="M24 50 H410 L438 72 H762 L790 50 H1176" stroke="url(#dm2_base)" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <path d="M350 50 H410 L438 28 H762 L790 50 H850" stroke="url(#dm2_pulse)" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="410" cy="50" r="5" fill="#1b2029" stroke="#a5b4fc" stroke-width="2"/>
+  <circle cx="790" cy="50" r="5" fill="#1b2029" stroke="#c4b5fd" stroke-width="2"/>
+  <circle cx="600" cy="28" r="3.5" fill="#c4b5fd"/>
+  <circle cx="600" cy="72" r="2.8" fill="#818cf8" fill-opacity="0.65"/>
+</svg>`,
+
+  darkContourCrease: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="dm3_a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#818cf8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.88"/>
+      <stop offset="72%" stop-color="#8b5cf6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dm3_b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#465063" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#465063" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 64 C220 26, 420 92, 600 54 C780 16, 980 86, 1200 48" stroke="url(#dm3_a)" stroke-width="1.6"/>
+  <path d="M0 44 C240 82, 420 20, 600 54 C780 88, 960 22, 1200 62" stroke="url(#dm3_b)" stroke-width="1.25"/>
+  <path d="M0 54 C280 54, 420 74, 600 54 C780 34, 920 54, 1200 54" stroke="url(#dm3_b)" stroke-width="1" stroke-dasharray="4 6"/>
+  <circle cx="600" cy="54" r="4.5" fill="#c4b5fd"/>
+  <circle cx="600" cy="54" r="11" stroke="#a5b4fc" stroke-opacity="0.32" stroke-width="1.2"/>
+  <circle cx="348" cy="57" r="2.2" fill="#818cf8" fill-opacity="0.7"/>
+  <circle cx="852" cy="50" r="2.2" fill="#a78bfa" fill-opacity="0.7"/>
+</svg>`,
+
+  darkBracketNotch: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" fill="none">
+  <defs>
+    <linearGradient id="dm4_edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#465063" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#64748b" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.92"/>
+      <stop offset="82%" stop-color="#64748b" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#465063" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dm4_fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M460 32 H740 L712 64 H488 Z" fill="url(#dm4_fill)"/>
+  <path d="M24 32 H460 C478 32, 480 64, 502 64 H698 C720 64, 722 32, 740 32 H1176" stroke="url(#dm4_edge)" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="#c4b5fd">
+    <circle cx="556" cy="48" r="2" fill-opacity="0.3"/>
+    <circle cx="578" cy="48" r="2.4" fill-opacity="0.6"/>
+    <circle cx="600" cy="48" r="3.2"/>
+    <circle cx="622" cy="48" r="2.4" fill-opacity="0.6"/>
+    <circle cx="644" cy="48" r="2" fill-opacity="0.3"/>
+  </g>
+</svg>`,
+
+  darkGradientSlashes: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" fill="none">
+  <defs>
+    <linearGradient id="dm5_rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#465063" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#64748b" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#a5b4fc" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#64748b" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#465063" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dm5_ticks" width="24" height="32" patternUnits="userSpaceOnUse">
+      <line x1="6" y1="28" x2="18" y2="4" stroke="#a5b4fc" stroke-opacity="0.48" stroke-width="1.6" stroke-linecap="round"/>
+    </pattern>
+    <linearGradient id="dm5_fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="22%" stop-color="#ffffff"/>
+      <stop offset="78%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="dm5_mask">
+      <rect x="0" y="0" width="1200" height="84" fill="url(#dm5_fade)"/>
+    </mask>
+  </defs>
+  <line x1="40" y1="24" x2="1160" y2="24" stroke="url(#dm5_rule)" stroke-width="1.2"/>
+  <rect x="120" y="26" width="960" height="32" fill="url(#dm5_ticks)" mask="url(#dm5_mask)"/>
+  <line x1="40" y1="60" x2="1160" y2="60" stroke="url(#dm5_rule)" stroke-width="1.2"/>
+  <rect x="593" y="35" width="14" height="14" rx="3" fill="#4f46e5" stroke="#c4b5fd" stroke-width="1.6"/>
+</svg>`,
 };
 
 export const SVG_ASSETS: SvgAssetItem[] = [
@@ -934,5 +1059,70 @@ export const SVG_ASSETS: SvgAssetItem[] = [
     hasCutout: false,
     jsxSnippet: `<SteppedCornerBracketSvg className="w-full h-auto" />`,
     svgCode: PURE_SVG_STRINGS.steppedCornerBracket,
+  },
+  {
+    id: 'dark-glow-hairline',
+    title: 'Dark Mode Luminous Horizon Line',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Transparent fading divider with a soft centered indigo-violet glow bloom and diamond node—built to break up dark slate (#1b2029) sections.',
+    dimensions: '1200 × 90',
+    formatNote: 'Pure transparent SVG · Dark mode',
+    hasCutout: false,
+    jsxSnippet: `<DarkGlowHairlineSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.darkGlowHairline,
+  },
+  {
+    id: 'dark-dashed-circuit',
+    title: 'Dark Mode Dashed Circuit Rule',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Minimal split-path circuit divider with muted slate dashes, luminous periwinkle highlight trace, and hollow junction nodes for dark bands.',
+    dimensions: '1200 × 100',
+    formatNote: 'Pure transparent SVG · Dark mode',
+    hasCutout: false,
+    jsxSnippet: `<DarkDashedCircuitSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.darkDashedCircuit,
+  },
+  {
+    id: 'dark-contour-crease',
+    title: 'Dark Mode Soft Contour Wave Seam',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Three ultra-fine overlapping contour wave hairlines in translucent periwinkle and slate to gently separate blocks inside dark sections.',
+    dimensions: '1200 × 110',
+    formatNote: 'Pure transparent SVG · Dark mode',
+    hasCutout: false,
+    jsxSnippet: `<DarkContourCreaseSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.darkContourCrease,
+  },
+  {
+    id: 'dark-bracket-notch',
+    title: 'Dark Mode Center Notch Divider',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Architectural hairline opening into a smooth central cradle notch with subtle indigo wash and fading 5-dot cadence on dark surfaces.',
+    dimensions: '1200 × 96',
+    formatNote: 'Pure transparent SVG · Dark mode',
+    hasCutout: false,
+    jsxSnippet: `<DarkBracketNotchSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.darkBracketNotch,
+  },
+  {
+    id: 'dark-gradient-slashes',
+    title: 'Dark Mode Angled Tick Band',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Fading angled slash ticks framed between two fine horizontal rules with a crisp centered square accent—crafted for long dark pages.',
+    dimensions: '1200 × 84',
+    formatNote: 'Pure transparent SVG · Dark mode',
+    hasCutout: false,
+    jsxSnippet: `<DarkGradientSlashesSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.darkGradientSlashes,
   },
 ];
