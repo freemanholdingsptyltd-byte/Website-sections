@@ -96,7 +96,7 @@ export function AssetLibraryPage({
                   href="#asset-grid"
                   className="inline-flex min-h-[46px] items-center justify-center rounded-[10px] bg-[#a5b4fc] px-5 py-2.5 font-heading text-sm font-semibold text-[#151b2b] transition-colors hover:bg-[#c4b5fd] whitespace-nowrap"
                 >
-                  Browse 15 assets
+                  Browse {SVG_ASSETS.length} assets
                 </a>
                 <button
                   type="button"

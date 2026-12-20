@@ -16,6 +16,16 @@ const PURE_SVG_DOWNLOADS = [
   { id: 'editorial-arrows', label: 'Loop Arrows & Quote Marks', code: PURE_SVG_STRINGS.editorialArrows },
   { id: 'dot-matrix-shapes', label: 'Organic Blob & Dot Matrix Pack', code: PURE_SVG_STRINGS.dotMatrixShapes },
   { id: 'automation-handover-flow', label: 'Automation Handover Sequence', code: PURE_SVG_STRINGS.automationHandoverFlow },
+  { id: 'organic-pebble-blob', label: 'Layered Pebble Blob Mask', code: PURE_SVG_STRINGS.organicPebbleBlob },
+  { id: 'ribbon-arch-shape', label: 'Gradient Ribbon Arch', code: PURE_SVG_STRINGS.ribbonArchShape },
+  { id: 'layered-wave-blob', label: 'Stacked Contour Blob', code: PURE_SVG_STRINGS.layeredWaveBlob },
+  { id: 'morph-pill-cluster', label: 'Geometric Pill & Blob Cluster', code: PURE_SVG_STRINGS.morphPillCluster },
+  { id: 'mesh-halftone-blob', label: 'Halftone & Halo Blob', code: PURE_SVG_STRINGS.meshHalftoneBlob },
+  { id: 'contour-wave-divider', label: 'Layered Contour Wave Divider', code: PURE_SVG_STRINGS.contourWaveDivider },
+  { id: 'angled-grid-divider', label: 'Asymmetric Angle & Micro-Grid Divider', code: PURE_SVG_STRINGS.angledGridDivider },
+  { id: 'curve-ribbon-divider', label: 'Swooping Ribbon & Node Divider', code: PURE_SVG_STRINGS.curveRibbonDivider },
+  { id: 'hairline-dot-separator', label: 'Editorial Rule & Accent Node Bar', code: PURE_SVG_STRINGS.hairlineDotSeparator },
+  { id: 'stepped-corner-bracket', label: 'Architectural Corner Frame & Ticks', code: PURE_SVG_STRINGS.steppedCornerBracket },
 ];
 
 export function ExportKitDrawer({ open, onClose }: ExportKitDrawerProps) {

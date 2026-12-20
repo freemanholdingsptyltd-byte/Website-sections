@@ -295,6 +295,250 @@ export const PURE_SVG_STRINGS = {
     <text x="102" y="235" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#f3f5f8">Status visible to your team</text>
   </g>
 </svg>`,
+
+  organicPebbleBlob: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" fill="none">
+  <defs>
+    <linearGradient id="pb_grad" x1="15%" y1="10%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.9"/>
+      <stop offset="56%" stop-color="#6366f1" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="pb_wash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+  <path d="M98 192 C78 122, 134 46, 218 42 C304 38, 358 106, 344 178 C330 248, 258 292, 184 282 C126 274, 112 242, 98 192 Z" fill="url(#pb_wash)" transform="translate(18 8) rotate(8 220 164)"/>
+  <path d="M84 180 C68 110, 128 38, 214 48 C298 58, 344 114, 330 186 C316 254, 246 286, 174 276 C114 268, 96 232, 84 180 Z" fill="url(#pb_grad)"/>
+  <path d="M92 178 C78 116, 132 52, 212 60 C288 68, 330 118, 318 182 C306 244, 242 272, 176 264 C122 256, 104 224, 92 178 Z" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.5"/>
+  <path d="M74 166 C60 98, 124 28, 214 36 C306 44, 356 108, 342 184 C328 258, 256 296, 176 286 C110 278, 86 226, 74 166 Z" stroke="#6366f1" stroke-opacity="0.34" stroke-width="1.25" stroke-dasharray="5 6"/>
+  <g fill="#4f46e5" fill-opacity="0.55">
+    <circle cx="52" cy="76" r="3"/>
+    <circle cx="68" cy="76" r="2.2" fill-opacity="0.35"/>
+    <circle cx="368" cy="242" r="3"/>
+    <circle cx="352" cy="254" r="2" fill="#8b5cf6"/>
+  </g>
+</svg>`,
+
+  ribbonArchShape: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" fill="none">
+  <defs>
+    <linearGradient id="ra_grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4338ca" stop-opacity="0.88"/>
+      <stop offset="52%" stop-color="#6366f1" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="ra_soft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <path d="M56 248 C56 132, 146 56, 266 56 H356 V118 H268 C184 118, 120 168, 120 248 Z" fill="url(#ra_soft)" transform="translate(14 14)"/>
+  <path d="M56 242 C56 126, 146 50, 266 50 H356 V112 H268 C184 112, 120 162, 120 242 Z" fill="url(#ra_grad)"/>
+  <path d="M88 242 C88 148, 164 81, 266 81 H356" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1.5"/>
+  <path d="M36 254 C36 112, 134 26, 270 26 H378" stroke="#6366f1" stroke-opacity="0.28" stroke-width="1.25"/>
+  <g stroke="#4f46e5" stroke-opacity="0.45" stroke-width="1.4">
+    <path d="M332 178 v10 M327 183 h10"/>
+    <path d="M58 64 v8 M54 68 h8"/>
+  </g>
+  <circle cx="308" cy="214" r="24" fill="#8b5cf6" fill-opacity="0.14"/>
+  <circle cx="308" cy="214" r="10" fill="#6366f1" fill-opacity="0.38"/>
+</svg>`,
+
+  layeredWaveBlob: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" fill="none">
+  <defs>
+    <linearGradient id="lw_outer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="lw_mid" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="lw_core" x1="10%" y1="10%" x2="90%" y2="90%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <path d="M62 162 C46 92, 114 34, 212 30 C306 26, 378 82, 364 158 C350 234, 286 276, 198 268 C118 260, 74 218, 62 162 Z" fill="url(#lw_outer)" stroke="#6366f1" stroke-opacity="0.28" stroke-width="1.2"/>
+  <path d="M98 160 C86 106, 138 64, 212 60 C284 56, 338 98, 328 158 C318 216, 268 248, 200 240 C138 232, 108 206, 98 160 Z" fill="url(#lw_mid)" stroke="#6366f1" stroke-opacity="0.34" stroke-width="1.2"/>
+  <path d="M136 158 C128 122, 164 94, 212 92 C260 90, 294 118, 288 158 C282 194, 250 216, 204 212 C164 208, 142 188, 136 158 Z" fill="url(#lw_core)"/>
+  <path d="M158 156 C152 134, 176 116, 210 114 C244 112, 266 132, 262 156 C258 180, 236 194, 206 190 C178 186, 164 176, 158 156 Z" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1.4"/>
+  <circle cx="210" cy="154" r="14" fill="#c4b5fd" fill-opacity="0.45"/>
+</svg>`,
+
+  morphPillCluster: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" fill="none">
+  <defs>
+    <linearGradient id="mp_pillA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="mp_pillB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="mp_dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.5" fill="#4f46e5" fill-opacity="0.42"/>
+    </pattern>
+  </defs>
+  <rect x="240" y="34" width="116" height="92" rx="14" fill="url(#mp_dots)"/>
+  <path d="M90 198 C62 162, 68 92, 128 66 C188 40, 264 62, 276 124 C288 186, 232 238, 168 232 C128 228, 106 218, 90 198 Z" fill="#6366f1" fill-opacity="0.14"/>
+  <rect x="64" y="92" width="194" height="58" rx="29" fill="url(#mp_pillA)" transform="rotate(-12 161 121)"/>
+  <rect x="136" y="146" width="210" height="54" rx="27" fill="url(#mp_pillB)" transform="rotate(-12 241 173)"/>
+  <circle cx="312" cy="110" r="36" stroke="#4f46e5" stroke-opacity="0.32" stroke-width="10" stroke-dasharray="114 140" stroke-linecap="round" transform="rotate(-40 312 110)"/>
+  <circle cx="96" cy="212" r="16" fill="#4f46e5" fill-opacity="0.22"/>
+  <circle cx="96" cy="212" r="6" fill="#4f46e5" fill-opacity="0.72"/>
+</svg>`,
+
+  meshHalftoneBlob: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" fill="none">
+  <defs>
+    <radialGradient id="mh_rad" cx="35%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.92"/>
+      <stop offset="52%" stop-color="#6366f1" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#312e81" stop-opacity="0.86"/>
+    </radialGradient>
+    <pattern id="mh_grid" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <circle cx="3" cy="3" r="2" fill="#ffffff" fill-opacity="0.34"/>
+    </pattern>
+    <clipPath id="mh_clip">
+      <path d="M96 178 C68 118, 118 48, 206 46 C294 44, 344 102, 326 174 C308 242, 238 272, 168 256 C126 246, 110 212, 96 178 Z"/>
+    </clipPath>
+    <clipPath id="mh_half">
+      <rect x="206" y="0" width="220" height="300"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="212" cy="156" rx="158" ry="118" stroke="#6366f1" stroke-opacity="0.32" stroke-width="1.3" stroke-dasharray="6 6" transform="rotate(-12 212 156)"/>
+  <path d="M96 178 C68 118, 118 48, 206 46 C294 44, 344 102, 326 174 C308 242, 238 272, 168 256 C126 246, 110 212, 96 178 Z" fill="url(#mh_rad)"/>
+  <g clip-path="url(#mh_clip)">
+    <g clip-path="url(#mh_half)">
+      <rect x="80" y="30" width="270" height="250" fill="url(#mh_grid)"/>
+    </g>
+  </g>
+  <circle cx="72" cy="212" r="5" fill="#4f46e5"/>
+  <circle cx="352" cy="96" r="4" fill="#8b5cf6"/>
+  <circle cx="364" cy="112" r="2.5" fill="#a78bfa"/>
+</svg>`,
+
+  contourWaveDivider: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sd1_wash" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="sd1_line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 78 C180 28, 360 124, 560 76 C760 28, 980 118, 1200 62 L1200 160 L0 160 Z" fill="url(#sd1_wash)"/>
+  <path d="M0 98 C220 52, 410 138, 640 94 C870 50, 1020 128, 1200 88 L1200 160 L0 160 Z" fill="#1b2029"/>
+  <path d="M0 58 C180 8, 360 104, 560 56 C760 8, 980 98, 1200 42" stroke="url(#sd1_line)" stroke-width="1.8" stroke-dasharray="6 7"/>
+  <circle cx="560" cy="56" r="4" fill="#6366f1"/>
+  <circle cx="560" cy="56" r="9" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>`,
+
+  angledGridDivider: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sd2_edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.4"/>
+    </linearGradient>
+    <pattern id="sd2_dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#6366f1" fill-opacity="0.32"/>
+    </pattern>
+  </defs>
+  <polygon points="0,34 1200,104 1200,140 0,140" fill="#eef2f6"/>
+  <polygon points="0,48 1200,114 1200,140 0,140" fill="#1b2029"/>
+  <polygon points="0,12 420,38 360,82 0,58" fill="url(#sd2_dots)"/>
+  <line x1="0" y1="34" x2="1200" y2="104" stroke="url(#sd2_edge)" stroke-width="2.5"/>
+  <g stroke="#4f46e5" stroke-opacity="0.55" stroke-width="1.6">
+    <path d="M294 22 v12 M288 28 h12"/>
+    <path d="M892 64 v12 M886 70 h12"/>
+  </g>
+</svg>`,
+
+  curveRibbonDivider: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sd3_a" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.1"/>
+      <stop offset="38%" stop-color="#4f46e5" stop-opacity="0.72"/>
+      <stop offset="72%" stop-color="#8b5cf6" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="sd3_b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#4338ca" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 108 C220 144, 380 28, 600 76 C820 124, 980 20, 1200 56" stroke="url(#sd3_a)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M0 54 C240 20, 400 128, 620 82 C840 36, 990 124, 1200 94" stroke="url(#sd3_b)" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#ffffff" stroke="#4f46e5" stroke-width="2.5">
+    <circle cx="318" cy="70" r="6"/>
+    <circle cx="610" cy="79" r="7" stroke="#6d28d9"/>
+    <circle cx="894" cy="78" r="6"/>
+  </g>
+</svg>`,
+
+  hairlineDotSeparator: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" fill="none">
+  <defs>
+    <linearGradient id="sd4_left" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="sd4_right" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="24" y1="50" x2="344" y2="50" stroke="url(#sd4_left)" stroke-width="1.5"/>
+  <line x1="456" y1="50" x2="776" y2="50" stroke="url(#sd4_right)" stroke-width="1.5"/>
+  <g fill="#4f46e5">
+    <circle cx="290" cy="50" r="2" fill-opacity="0.35"/>
+    <circle cx="308" cy="50" r="2.5" fill-opacity="0.55"/>
+    <circle cx="328" cy="50" r="3" fill-opacity="0.8"/>
+    <circle cx="472" cy="50" r="3" fill="#6d28d9" fill-opacity="0.8"/>
+    <circle cx="492" cy="50" r="2.5" fill="#7c3aed" fill-opacity="0.55"/>
+    <circle cx="510" cy="50" r="2" fill="#8b5cf6" fill-opacity="0.35"/>
+  </g>
+  <circle cx="400" cy="50" r="22" stroke="#6366f1" stroke-opacity="0.28" stroke-width="1.25" stroke-dasharray="4 4"/>
+  <rect x="391" y="41" width="18" height="18" rx="4" transform="rotate(45 400 50)" fill="#4f46e5" fill-opacity="0.14" stroke="#4f46e5" stroke-width="1.8"/>
+  <circle cx="400" cy="50" r="3.5" fill="#6d28d9"/>
+  <g stroke="#64748b" stroke-opacity="0.4" stroke-width="1.2">
+    <line x1="164" y1="43" x2="164" y2="57"/>
+    <line x1="636" y1="43" x2="636" y2="57"/>
+  </g>
+</svg>`,
+
+  steppedCornerBracket: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" fill="none">
+  <defs>
+    <linearGradient id="sd5_tl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="sd5_br" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 128 V52 C40 42.0589 48.0589 34 58 34 H158" stroke="url(#sd5_tl)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M56 106 V62 C56 55.3726 61.3726 50 68 50 H122" stroke="#6366f1" stroke-opacity="0.3" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <path d="M380 152 V228 C380 237.941 371.941 246 362 246 H262" stroke="url(#sd5_br)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M364 174 V218 C364 224.627 358.627 230 352 230 H298" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <rect x="76" y="70" width="268" height="140" rx="14" stroke="#6366f1" stroke-opacity="0.22" stroke-width="1.2" fill="#4f46e5" fill-opacity="0.04"/>
+  <g stroke="#4f46e5" stroke-opacity="0.55" stroke-width="1.4">
+    <path d="M352 44 v12 M346 50 h12"/>
+    <path d="M68 224 v12 M62 230 h12"/>
+  </g>
+  <g fill="#4f46e5" fill-opacity="0.5">
+    <circle cx="182" cy="34" r="2.5"/>
+    <circle cx="196" cy="34" r="2" fill-opacity="0.3"/>
+    <circle cx="238" cy="246" r="2.5" fill="#8b5cf6"/>
+    <circle cx="224" cy="246" r="2" fill="#8b5cf6" fill-opacity="0.3"/>
+  </g>
+</svg>`,
 };
 
 export const SVG_ASSETS: SvgAssetItem[] = [
@@ -560,5 +804,135 @@ export const SVG_ASSETS: SvgAssetItem[] = [
     hasCutout: false,
     jsxSnippet: `<AutomationHandoverFlowSvg className="w-full h-auto" />`,
     svgCode: PURE_SVG_STRINGS.automationHandoverFlow,
+  },
+  {
+    id: 'organic-pebble-blob',
+    title: 'Layered Pebble Blob Mask',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Smooth asymmetric rounded-triangle blob with an offset translucent shadow layer, dashed outer contour, and anchor micro-dots.',
+    dimensions: '420 × 320',
+    formatNote: 'Pure transparent SVG',
+    hasCutout: false,
+    jsxSnippet: `<OrganicPebbleBlobSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.organicPebbleBlob,
+  },
+  {
+    id: 'ribbon-arch-shape',
+    title: 'Gradient Ribbon Arch',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Curved architectural ribbon arc sweeping smoothly from left to top-right with nested hairline guides and subtle circular accents.',
+    dimensions: '420 × 300',
+    formatNote: 'Pure transparent SVG',
+    hasCutout: false,
+    jsxSnippet: `<RibbonArchShapeSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.ribbonArchShape,
+  },
+  {
+    id: 'layered-wave-blob',
+    title: 'Stacked Contour Blob',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Three concentric topographic organic blobs with stepped indigo-to-violet opacity washes and crisp inner contour lines.',
+    dimensions: '420 × 300',
+    formatNote: 'Pure transparent SVG',
+    hasCutout: false,
+    jsxSnippet: `<LayeredWaveBlobSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.layeredWaveBlob,
+  },
+  {
+    id: 'morph-pill-cluster',
+    title: 'Geometric Pill & Blob Cluster',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Angled stadium pills layered over a soft organic wash, quarter-ring arc, and dot-matrix square for feature and pricing backdrops.',
+    dimensions: '420 × 280',
+    formatNote: 'Pure transparent SVG',
+    hasCutout: false,
+    jsxSnippet: `<MorphPillClusterSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.morphPillCluster,
+  },
+  {
+    id: 'mesh-halftone-blob',
+    title: 'Halftone & Halo Blob',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Radial-gradient organic blob clipped with a diagonal halftone dot field and encircled by a dashed orbital hairline ring.',
+    dimensions: '420 × 300',
+    formatNote: 'Pure transparent SVG',
+    hasCutout: false,
+    jsxSnippet: `<MeshHalftoneBlobSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.meshHalftoneBlob,
+  },
+  {
+    id: 'contour-wave-divider',
+    title: 'Layered Contour Wave Divider',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Full-width wave section transition bridging light bands into #1b2029 dark slate with a translucent indigo crest and dashed contour line.',
+    dimensions: '1200 × 160',
+    formatNote: 'Pure transparent SVG',
+    hasCutout: false,
+    jsxSnippet: `<ContourWaveDividerSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.contourWaveDivider,
+  },
+  {
+    id: 'angled-grid-divider',
+    title: 'Asymmetric Angle & Micro-Grid Divider',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Crisp diagonal section divider with a hairline indigo gradient edge, subtle dot-matrix pocket, and corner registration ticks.',
+    dimensions: '1200 × 140',
+    formatNote: 'Pure transparent SVG',
+    hasCutout: false,
+    jsxSnippet: `<AngledGridDividerSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.angledGridDivider,
+  },
+  {
+    id: 'curve-ribbon-divider',
+    title: 'Swooping Ribbon & Node Divider',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Double intersecting indigo-violet S-curve divider accented with three minimalist milestone nodes for separating Hero and feature bands.',
+    dimensions: '1200 × 150',
+    formatNote: 'Pure transparent SVG',
+    hasCutout: false,
+    jsxSnippet: `<CurveRibbonDividerSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.curveRibbonDivider,
+  },
+  {
+    id: 'hairline-dot-separator',
+    title: 'Editorial Rule & Accent Node Bar',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Fading hairline divider centered around a soft rotated diamond emblem with tapering opacity dots and technical tick marks.',
+    dimensions: '800 × 100',
+    formatNote: 'Pure transparent SVG',
+    hasCutout: false,
+    jsxSnippet: `<HairlineDotSeparatorSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.hairlineDotSeparator,
+  },
+  {
+    id: 'stepped-corner-bracket',
+    title: 'Architectural Corner Frame & Ticks',
+    category: 'design-elements',
+    categoryLabel: 'Design Elements',
+    description:
+      'Paired L-shaped indigo-violet corner brackets with dashed inner guides, crosshairs, and tinted center box for framing quotes or previews.',
+    dimensions: '420 × 280',
+    formatNote: 'Pure transparent SVG',
+    hasCutout: false,
+    jsxSnippet: `<SteppedCornerBracketSvg className="w-full h-auto" />`,
+    svgCode: PURE_SVG_STRINGS.steppedCornerBracket,
   },
 ];

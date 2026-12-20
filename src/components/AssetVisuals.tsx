@@ -848,6 +848,76 @@ export function RenderAssetVisual({
           dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.automationHandoverFlow }}
         />
       );
+    case 'organic-pebble-blob':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center p-3"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.organicPebbleBlob }}
+        />
+      );
+    case 'ribbon-arch-shape':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center p-3"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.ribbonArchShape }}
+        />
+      );
+    case 'layered-wave-blob':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center p-3"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.layeredWaveBlob }}
+        />
+      );
+    case 'morph-pill-cluster':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center p-3"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.morphPillCluster }}
+        />
+      );
+    case 'mesh-halftone-blob':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center p-3"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.meshHalftoneBlob }}
+        />
+      );
+    case 'contour-wave-divider':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center px-2 [&_svg]:w-full [&_svg]:h-auto [&_svg]:rounded-md"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.contourWaveDivider }}
+        />
+      );
+    case 'angled-grid-divider':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center px-2 [&_svg]:w-full [&_svg]:h-auto [&_svg]:rounded-md"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.angledGridDivider }}
+        />
+      );
+    case 'curve-ribbon-divider':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center px-2 [&_svg]:w-full [&_svg]:h-auto"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.curveRibbonDivider }}
+        />
+      );
+    case 'hairline-dot-separator':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center px-2 [&_svg]:w-full [&_svg]:h-auto"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.hairlineDotSeparator }}
+        />
+      );
+    case 'stepped-corner-bracket':
+      return (
+        <div
+          className="flex h-full w-full items-center justify-center p-3"
+          dangerouslySetInnerHTML={{ __html: PURE_SVG_STRINGS.steppedCornerBracket }}
+        />
+      );
     default:
       return null;
   }
