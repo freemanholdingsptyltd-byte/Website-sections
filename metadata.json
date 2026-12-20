@@ -1,0 +1,6 @@
+{
+  "name": "Sydney Asset Studio",
+  "description": "Two-page website SVG asset library and full-width section showcase featuring transparent-background Australian portraits and subtle contour design elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
